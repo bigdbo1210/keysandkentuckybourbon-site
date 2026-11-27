@@ -1,0 +1,12 @@
+# Keys and Kentucky Bourbon — everyone is welcome, especially social crawlers.
+User-agent: facebookexternalhit
+Allow: /
+
+User-agent: facebookcatalog
+Allow: /
+
+User-agent: Twitterbot
+Allow: /
+
+User-agent: *
+Allow: /
